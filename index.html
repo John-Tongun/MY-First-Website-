@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Hub - Fresh Food Delivery</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🍔 FoodHub</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#team">Team Members</a></li>
+                <li><a href="#cart" class="cart-link">🛒 Cart</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Twins Restaurant Rock City Juba South Sudan</h1>
+            <p>Fresh, Delicious Food Delivered to Your Door</p>
+            <button class="cta-button">Order Now</button>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="burgers">Burgers</button>
+                <button class="filter-btn" data-filter="pizza">Pizza</button>
+                <button class="filter-btn" data-filter="salads">Salads</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+                <!-- Burger Products -->
+                <div class="product-card" data-category="burgers">
+                    <div class="product-image">🍔</div>
+                    <h3>Classic Burger</h3>
+                    <p class="description">Juicy beef patty with fresh lettuce and tomato</p>
+                    <div class="product-footer">
+                        <span class="price">$8.99</span>
+                        <button class="add-to-cart" onclick="addToCart('Classic Burger', 8.99)">Add</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="burgers">
+                    <div class="product-image">🍔</div>
+                    <h3>Deluxe Burger</h3>
+                    <p class="description">Double patty with bacon, cheese, and special sauce</p>
+                    <div class="product-footer">
+                        <span class="price">$12.99</span>
+                        <button class="add-to-cart" onclick="addToCart('Deluxe Burger', 12.99)">Add</button>
+                    </div>
+                </div>
+
+                <!-- Pizza Products -->
+                <div class="product-card" data-category="pizza">
+                    <div class="product-image">🍕</div>
+                    <h3>Margherita Pizza</h3>
+                    <p class="description">Fresh mozzarella, basil, and tomato sauce</p>
+                    <div class="product-footer">
+                        <span class="price">$10.99</span>
+                        <button class="add-to-cart" onclick="addToCart('Margherita Pizza', 10.99)">Add</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pizza">
+                    <div class="product-image">🍕</div>
+                    <h3>Pepperoni Pizza</h3>
+                    <p class="description">Loaded with pepperoni and mozzarella cheese</p>
+                    <div class="product-footer">
+                        <span class="price">$12.99</span>
+                        <button class="add-to-cart" onclick="addToCart('Pepperoni Pizza', 12.99)">Add</button>
+                    </div>
+                </div>
+
+                <!-- Salad Products -->
+                <div class="product-card" data-category="salads">
+                    <div class="product-image">🥗</div>
+                    <h3>Garden Salad</h3>
+                    <p class="description">Mixed greens with fresh vegetables and dressing</p>
+                    <div class="product-footer">
+                        <span class="price">$6.99</span>
+                        <button class="add-to-cart" onclick="addToCart('Garden Salad', 6.99)">Add</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="salads">
+                    <div class="product-image">🥗</div>
+                    <h3>Caesar Salad</h3>
+                    <p class="description">Romaine lettuce, parmesan, and classic Caesar dressing</p>
+                    <div class="product-footer">
+                        <span class="price">$7.99</span>
+                        <button class="add-to-cart" onclick="addToCart('Caesar Salad', 7.99)">Add</button>
+                    </div>
+                </div>
+
+                <!-- Drink Products -->
+                <div class="product-card" data-category="drinks">
+                    <div class="product-image">🥤</div>
+                    <h3>Soft Drink</h3>
+                    <p class="description">Refreshing cold beverage - Coke, Sprite, etc</p>
+                    <div class="product-footer">
+                        <span class="price">$2.99</span>
+                        <button class="add-to-cart" onclick="addToCart('Soft Drink', 2.99)">Add</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="drinks">
+                    <div class="product-image">🧃</div>
+                    <h3>Fresh Juice</h3>
+                    <p class="description">Freshly squeezed orange or apple juice</p>
+                    <div class="product-footer">
+                        <span class="price">$3.99</span>
+                        <button class="add-to-cart" onclick="addToCart('Fresh Juice', 3.99)">Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About FoodHub</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>FoodHub is your go-to destination for delicious, fresh food delivered straight to your door. We partner with the finest local restaurants and food vendors to bring you quality meals at affordable prices.</p>
+                    <ul class="features-list">
+                        <li>✓ Fresh ingredients daily</li>
+                        <li>✓ Fast delivery service</li>
+                        <li>✓ Best prices guaranteed</li>
+                        <li>✓ 24/7 customer support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-box">
+                        <h3>📍 Address</h3>
+                        <p>Rock Market Center Street, Rock City, Juba South Sudan</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>📞 Phone</h3>
+                        <p>+211 9244 92888</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>✉️ Email</h3>
+                        <p>info@twinsrestaurant.com</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery:</span>
+                    <span>$5.00</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total:</span>
+                    <span id="total">$5.00</span>
+                </div>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 FoodHub. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
